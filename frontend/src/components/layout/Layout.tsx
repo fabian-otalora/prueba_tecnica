@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import { Link } from 'react-router';
 import logo from '../../assets/palmera.png';
 
-/** Estructura general de la app: encabezado y contenido centrado. */
+/** Estructura de la app: encabezado y contenido. */
 export function Layout({ children }: { children: ReactNode }) {
   return (
     <div className="min-h-screen bg-slate-50 font-sans text-slate-800">

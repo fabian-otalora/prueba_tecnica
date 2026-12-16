@@ -8,11 +8,11 @@ interface HotelListProps {
   onDelete: (hotel: Hotel) => void;
 }
 
-/** Botón de acción de las cards: ícono negro con área de clic amplia. */
+/** Botón de acción de las cards */
 const actionButton =
   'flex h-10 w-10 items-center justify-center rounded-lg text-black transition hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-sky-300';
 
-/** Grilla responsive de hoteles: 1 columna en móvil, 2 en tablet y 3 en pantallas grandes. */
+/** Grilla responsive de hoteles */
 export function HotelList({ hotels, onDelete }: HotelListProps) {
   if (hotels.length === 0) {
     return (

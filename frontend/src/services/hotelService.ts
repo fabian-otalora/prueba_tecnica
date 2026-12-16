@@ -1,7 +1,7 @@
 import { httpClient } from '../api/httpClient';
 import type { ApiResponse, Hotel, HotelPayload } from '../types';
 
-/** CRUD de hoteles contra la API REST. */
+/** CRUD de hoteles contra la API REST */
 export const hotelService = {
   async list(): Promise<Hotel[]> {
     const { data } = await httpClient.get<ApiResponse<Hotel[]>>('/hotels');

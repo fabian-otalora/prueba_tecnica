@@ -10,7 +10,7 @@ import { hotelService } from '../services/hotelService';
 import { toApiError } from '../api/apiError';
 import type { HotelPayload, ValidationErrors } from '../types';
 
-/** Crear (/hotels/new) o editar (/hotels/:id/edit) un hotel. */
+/** Crear (/hotels/new) o editar (/hotels/:id/edit) un hotel */
 export function HotelFormPage() {
   const { id } = useParams();
   const hotelId = id ? Number(id) : null;

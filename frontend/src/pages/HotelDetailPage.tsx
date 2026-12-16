@@ -14,7 +14,7 @@ import type { HotelRoom, HotelRoomPayload, ValidationErrors } from '../types';
 
 type Feedback = { type: 'error' | 'success'; message: string } | null;
 
-/** Detalle del hotel y configuración de sus habitaciones. */
+/** Detalle del hotel y configuración de sus habitaciones */
 export function HotelDetailPage() {
   const hotelId = Number(useParams().id);
   const { hotel, loading, error, reload } = useHotel(hotelId);

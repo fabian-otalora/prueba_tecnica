@@ -4,7 +4,7 @@ import { HotelsPage } from './pages/HotelsPage';
 import { HotelFormPage } from './pages/HotelFormPage';
 import { HotelDetailPage } from './pages/HotelDetailPage';
 
-/** Rutas de la aplicación. */
+/** Rutas de la aplicación */
 export default function App() {
   return (
     <BrowserRouter>

@@ -6,8 +6,8 @@ use Exception;
 use Illuminate\Http\JsonResponse;
 
 /**
- * Violación de una regla de negocio.
- * Responde 422 con el mismo formato que las validaciones de Laravel.
+ * Violación de una regla de negocio
+ * Responde 422 con el mismo formato que las validaciones de Laravel
  */
 class BusinessRuleException extends Exception
 {

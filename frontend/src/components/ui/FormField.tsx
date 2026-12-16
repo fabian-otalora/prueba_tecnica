@@ -7,7 +7,7 @@ interface FormFieldProps {
   children: ReactNode;
 }
 
-/** Campo de formulario accesible: etiqueta, control y mensaje de error. */
+/** Campo de formulario */
 export function FormField({ id, label, error, children }: FormFieldProps) {
   return (
     <div className="flex flex-col gap-1">

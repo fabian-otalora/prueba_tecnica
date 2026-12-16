@@ -2,7 +2,7 @@ import type { HotelPayload, ValidationErrors } from '../types';
 
 export const NIT_PATTERN = /^\d{9}-\d$/;
 
-/** Valida los datos básicos y tributarios de un hotel. */
+/** Valida los datos básicos y tributarios de un hotel */
 export function validateHotel(p: HotelPayload): ValidationErrors {
   const errors: ValidationErrors = {};
   if (!p.name) errors.name = ['El nombre es obligatorio.'];

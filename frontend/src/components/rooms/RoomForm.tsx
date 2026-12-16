@@ -35,7 +35,7 @@ export function RoomForm({
 
   const handleTypeChange = (e: ChangeEvent<HTMLSelectElement>) => {
     setRoomTypeId(e.target.value);
-    setAccommodationId(''); // la acomodación anterior podría no ser válida para el nuevo tipo
+    setAccommodationId('');
   };
 
   const handleSubmit = (e: FormEvent<HTMLFormElement>) => {

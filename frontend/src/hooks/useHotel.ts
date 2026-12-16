@@ -3,7 +3,7 @@ import { hotelService } from '../services/hotelService';
 import { toApiError } from '../api/apiError';
 import type { Hotel } from '../types';
 
-/** Un hotel con sus habitaciones; si el id es null no consulta nada. */
+/** Un hotel con sus habitaciones */
 export function useHotel(id: number | null) {
   const [hotel, setHotel] = useState<Hotel | null>(null);
   const [loading, setLoading] = useState(id !== null);

@@ -1,7 +1,7 @@
 import { httpClient } from '../api/httpClient';
 import type { ApiResponse, HotelRoom, HotelRoomPayload } from '../types';
 
-/** Gestión de habitaciones asignadas a un hotel (recurso anidado). */
+/** Gestión de habitaciones asignadas a un hotel */
 export const roomService = {
   async create(hotelId: number, payload: HotelRoomPayload): Promise<HotelRoom> {
     const { data } = await httpClient.post<ApiResponse<HotelRoom>>(`/hotels/${hotelId}/rooms`, payload);

@@ -4,21 +4,20 @@ export interface RoomValidationContext {
   roomTypes: RoomType[];
   rooms: HotelRoom[];
   maxRooms: number;
-  /** Id del registro en edición; no cuenta en los totales ni en los duplicados. */
   editingId?: number | null;
 }
 
-/** Acomodaciones permitidas para un tipo de habitación. */
+/** Acomodaciones permitidas para un tipo de habitación */
 export function getAllowedAccommodations(roomTypes: RoomType[], roomTypeId: number): Accommodation[] {
   return roomTypes.find((t) => t.id === roomTypeId)?.accommodations ?? [];
 }
 
-/** Total de habitaciones configuradas, sin contar opcionalmente un registro. */
+/** Total de habitaciones configuradas, sin contar opcionalmente un registro */
 export function configuredRooms(rooms: HotelRoom[], excludeId?: number | null): number {
   return rooms.filter((r) => r.id !== excludeId).reduce((sum, r) => sum + r.quantity, 0);
 }
 
-/** Aplica las reglas de acomodación válida, combinación única y capacidad máxima. */
+/** Aplica las reglas de acomodación válida, combinación única y capacidad máxima */
 export function validateRoom(payload: HotelRoomPayload, ctx: RoomValidationContext): ValidationErrors {
   const errors: ValidationErrors = {};
   const allowed = getAllowedAccommodations(ctx.roomTypes, payload.room_type_id);

@@ -15,7 +15,7 @@ export const roomTypes: RoomType[] = [
 
 export const cities: City[] = [{ id: 1, name: 'CARTAGENA' }];
 
-/** Crea una fila de configuración de habitaciones para las pruebas. */
+/** Crea una fila de configuración de habitaciones para las pruebas */
 export const makeRoom = (id: number, typeId: number, accId: number, quantity: number): HotelRoom => ({
   id,
   quantity,

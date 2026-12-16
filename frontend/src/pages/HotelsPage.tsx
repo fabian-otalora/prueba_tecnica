@@ -7,7 +7,7 @@ import { Alert } from '../components/ui/Alert';
 import { buttonPrimary } from '../components/ui/styles';
 import type { Hotel } from '../types';
 
-/** Listado de hoteles. */
+/** Listado de hoteles */
 export function HotelsPage() {
   const { hotels, loading, error, remove } = useHotels();
 

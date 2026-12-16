@@ -3,7 +3,7 @@ import { catalogService } from '../services/catalogService';
 import { toApiError } from '../api/apiError';
 import type { City, RoomType } from '../types';
 
-/** Carga los catálogos una sola vez. */
+/** Carga los catálogos */
 export function useCatalogs() {
   const [cities, setCities] = useState<City[]>([]);
   const [roomTypes, setRoomTypes] = useState<RoomType[]>([]);

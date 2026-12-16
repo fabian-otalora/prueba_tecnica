@@ -3,7 +3,7 @@
 namespace App\Enums;
 
 /**
- * Acomodaciones del catálogo.
+ * Acomodaciones del catálogo
  */
 enum AccommodationCode: string
 {
@@ -12,7 +12,7 @@ enum AccommodationCode: string
     case TRIPLE = 'TRIPLE';
     case CUADRUPLE = 'CUADRUPLE';
 
-    /** Nombre legible para mostrar. */
+    /** Nombre para mostrar */
     public function label(): string
     {
         return match ($this) {

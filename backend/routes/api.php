@@ -14,6 +14,6 @@ Route::prefix('v1')->group(function () {
 
     Route::apiResource('hotels', HotelController::class);
 
-    // scoped(): una habitación solo se resuelve si pertenece al hotel de la URL
+    // una habitación solo se resuelve si pertenece al hotel de la URL
     Route::apiResource('hotels.rooms', HotelRoomController::class)->scoped()->except('show');
 });

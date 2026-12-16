@@ -3,7 +3,7 @@ import { hotelService } from '../services/hotelService';
 import { toApiError } from '../api/apiError';
 import type { Hotel } from '../types';
 
-/** Lista de hoteles con recarga y eliminación. */
+/** Lista de hoteles */
 export function useHotels() {
   const [hotels, setHotels] = useState<Hotel[]>([]);
   const [loading, setLoading] = useState(true);

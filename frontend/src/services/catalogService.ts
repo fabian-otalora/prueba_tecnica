@@ -1,7 +1,7 @@
 import { httpClient } from '../api/httpClient';
 import type { ApiResponse, City, RoomType } from '../types';
 
-/** Consulta los catálogos de solo lectura. */
+/** Consulta los catálogos */
 export const catalogService = {
   async getCities(): Promise<City[]> {
     const { data } = await httpClient.get<ApiResponse<City[]>>('/catalogs/cities');

@@ -3,8 +3,7 @@
 namespace App\Enums;
 
 /**
- * Tipos de habitación y las acomodaciones que permite cada uno.
- * Es la fuente única de la regla de negocio; el seeder la lleva a la BD.
+ * Tipos de habitación y las acomodaciones que permite cada uno
  */
 enum RoomTypeCode: string
 {

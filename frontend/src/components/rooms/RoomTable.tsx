@@ -9,7 +9,7 @@ interface RoomTableProps {
   onDelete: (room: HotelRoom) => void;
 }
 
-/** Tabla CANTIDAD | TIPO | ACOMODACIÓN con desplazamiento horizontal en móviles. */
+/** Tabla CANTIDAD | TIPO | ACOMODACIÓN  */
 export function RoomTable({ rooms, onEdit, onDelete }: RoomTableProps) {
   return (
     <div className="overflow-x-auto rounded-xl bg-white shadow-sm">

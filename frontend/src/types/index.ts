@@ -12,7 +12,7 @@ export interface CatalogItem {
   
   export type Accommodation = CatalogItem;
   
-  /** Tipo de habitación con sus acomodaciones permitidas. */
+  /** Tipo de habitación con sus acomodaciones permitidas */
   export interface RoomType extends CatalogItem {
     accommodations: Accommodation[];
   }
@@ -50,7 +50,7 @@ export interface CatalogItem {
     quantity: number;
   }
   
-  /** Errores por campo (mismo formato que Laravel). */
+  /** Errores por campo */
   export type ValidationErrors = Record<string, string[]>;
   
   /** Envoltura "data" de los API Resources de Laravel. */

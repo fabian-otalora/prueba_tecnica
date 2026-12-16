@@ -6,7 +6,7 @@ interface AlertProps {
   message: string;
 }
 
-/** Mensaje de retroalimentación con ícono. */
+/** Mensaje de retroalimentación */
 export function Alert({ type = 'error', message }: AlertProps) {
   const isError = type === 'error';
   return (

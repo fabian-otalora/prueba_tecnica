@@ -56,7 +56,7 @@ export function HotelForm({ cities, initialValues, serverErrors = {}, submitting
           <input id="name" name="name" value={values.name} onChange={handleChange} className={inputClass} />
         </FormField>
         <FormField id="nit" label="NIT" error={allErrors.nit?.[0]}>
-          <input id="nit" name="nit" placeholder="12345678-9" value={values.nit} onChange={handleChange} className={inputClass} />
+          <input id="nit" name="nit" placeholder="900123456-7" value={values.nit} maxLength={11} onChange={handleChange} className={inputClass} />
         </FormField>
         <FormField id="address" label="Dirección" error={allErrors.address?.[0]}>
           <input id="address" name="address" value={values.address} onChange={handleChange} className={inputClass} />

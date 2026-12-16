@@ -23,7 +23,7 @@ class HotelApiTest extends TestCase
             'name' => 'Decameron Cartagena',
             'address' => 'Calle 23 58-25',
             'city_id' => City::where('name', 'CARTAGENA')->value('id'),
-            'nit' => '12345678-9',
+            'nit' => '900123456-7',
             'max_rooms' => 43,
         ], $overrides));
     }
@@ -54,7 +54,7 @@ class HotelApiTest extends TestCase
     public function test_rejects_duplicated_hotel(): void
     {
         $this->createHotel();
-        $this->createHotel(['name' => 'decameron cartagena', 'nit' => '99999999-9'])
+        $this->createHotel(['name' => 'decameron cartagena', 'nit' => '900999999-1'])
             ->assertUnprocessable()->assertJsonValidationErrors('name');
     }
 
@@ -78,5 +78,14 @@ class HotelApiTest extends TestCase
         $id = $this->createHotel(['max_rooms' => 10])->json('data.id');
         $this->postJson("/api/v1/hotels/{$id}/rooms", $this->room('ESTANDAR', 'DOBLE', 11))
             ->assertUnprocessable()->assertJsonValidationErrors('quantity');
+    }
+
+    public function test_rejects_nit_with_invalid_format(): void
+    {
+        foreach (['12345678-9', '1234567890-1', '123456789', '123456789-12', 'ABC456789-1'] as $nit) {
+            $this->createHotel(['nit' => $nit])
+                ->assertUnprocessable()
+                ->assertJsonValidationErrors('nit');
+        }
     }
 }

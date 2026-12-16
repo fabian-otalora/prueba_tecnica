@@ -30,7 +30,7 @@ class HotelRequest extends FormRequest
             'name' => ['required', 'string', 'max:150', Rule::unique('hotels', 'name')->ignore($hotel)],
             'address' => ['required', 'string', 'max:200'],
             'city_id' => ['required', 'integer', 'exists:cities,id'],
-            'nit' => ['required', 'string', 'max:20', 'regex:/^\d{6,10}-\d$/', Rule::unique('hotels', 'nit')->ignore($hotel)],
+            'nit' => ['required', 'string', 'max:20', 'regex:/^\d{9}-\d$/', Rule::unique('hotels', 'nit')->ignore($hotel)],
             'max_rooms' => ['required', 'integer', 'min:1', 'max:10000'],
         ];
     }
@@ -41,7 +41,7 @@ class HotelRequest extends FormRequest
             'required' => 'El campo :attribute es obligatorio.',
             'name.unique' => 'Ya existe un hotel con ese nombre.',
             'nit.unique' => 'Ya existe un hotel con ese NIT.',
-            'nit.regex' => 'El NIT debe tener el formato 12345678-9.',
+            'nit.regex' => 'El NIT debe tener 9 dígitos más un dígito de verificación separado por un guion (ej: 900123456-7).',
             'exists' => 'El :attribute seleccionado no existe.',
             'min' => 'El campo :attribute debe ser al menos :min.',
         ];

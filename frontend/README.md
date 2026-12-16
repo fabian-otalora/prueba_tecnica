@@ -4,7 +4,7 @@
 
 Aplicación para registrar los hoteles de la compañía con sus datos básicos y tributarios, y asignarles tipos de habitación y acomodaciones según las reglas de negocio.
 
-El **backend** (API en Laravel) y el **frontend** (SPA en React) están desacoplados y se comunican solo por HTTP/JSON.
+El **backend** (API en Laravel) y el **frontend** (SPA en React) están desacoplados y se comunican solo por HTTP/JSON. La base de datos esta construida en PostgreSQL
 
 
 ## Instalación

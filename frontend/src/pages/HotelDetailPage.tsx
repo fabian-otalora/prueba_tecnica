@@ -68,7 +68,7 @@ export function HotelDetailPage() {
 
   return (
     <section className="space-y-6">
-      <Link to="/" className="text-sm text-sky-700 hover:underline">
+      <Link to="/" className="text-sm text-sky-700">
         <FontAwesomeIcon icon={faArrowLeft} /> Volver
       </Link>
 

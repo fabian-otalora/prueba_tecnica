@@ -32,9 +32,16 @@ describe('roomRules', () => {
 });
 
 describe('hotelRules', () => {
-  it('valida el formato del NIT', () => {
-    const base = { name: 'X', address: 'Y', city_id: 1, max_rooms: 1 };
-    expect(validateHotel({ ...base, nit: '123' }).nit).toBeDefined();
-    expect(validateHotel({ ...base, nit: '12345678-9' })).toEqual({});
+  const base = { name: 'X', address: 'Y', city_id: 1, max_rooms: 1 };
+
+  it('acepta 9 dígitos, guion y dígito de verificación', () => {
+    expect(validateHotel({ ...base, nit: '900123456-7' })).toEqual({});
   });
+
+  it.each(['12345678-9', '1234567890-1', '123456789', '123456789-12', 'ABC456789-1'])(
+    'rechaza el NIT con formato inválido %s',
+    (nit) => {
+      expect(validateHotel({ ...base, nit }).nit).toBeDefined();
+    },
+  );
 });

@@ -45,7 +45,7 @@ export function HotelFormPage() {
 
   return (
     <section className="mx-auto max-w-3xl space-y-6">
-      <Link to="/" className="text-sm text-sky-700 hover:underline">
+      <Link to="/" className="text-sm text-sky-700">
         <FontAwesomeIcon icon={faArrowLeft} /> Volver
       </Link>
       <h1 className="text-2xl font-semibold">{hotelId ? 'Editar hotel' : 'Nuevo hotel'}</h1>

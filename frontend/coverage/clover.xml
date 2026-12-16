@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1797386140195" clover="3.2.0">
+  <project timestamp="1797386140195" name="All files">
+    <metrics statements="80" coveredstatements="78" conditionals="63" coveredconditionals="49" methods="29" coveredmethods="28" elements="172" coveredelements="155" complexity="0" loc="80" ncloc="80" packages="5" files="7" classes="7"/>
+    <package name="components.hotels">
+      <metrics statements="15" coveredstatements="15" conditionals="8" coveredconditionals="6" methods="7" coveredmethods="6"/>
+      <file name="HotelForm.tsx" path="/Users/fabi/Desktop/Apps/Prueba_Tecnica_ITBF/frontend/src/components/hotels/HotelForm.tsx">
+        <metrics statements="15" coveredstatements="15" conditionals="8" coveredconditionals="6" methods="7" coveredmethods="6"/>
+        <line num="19" count="1" type="stmt"/>
+        <line num="21" count="1" type="stmt"/>
+        <line num="31" count="52" type="cond" truecount="1" falsecount="1"/>
+        <line num="32" count="52" type="stmt"/>
+        <line num="33" count="52" type="stmt"/>
+        <line num="35" count="52" type="stmt"/>
+        <line num="36" count="48" type="stmt"/>
+        <line num="38" count="52" type="stmt"/>
+        <line num="39" count="2" type="stmt"/>
+        <line num="40" count="2" type="stmt"/>
+        <line num="47" count="2" type="stmt"/>
+        <line num="48" count="2" type="stmt"/>
+        <line num="49" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="52" count="52" type="stmt"/>
+        <line num="68" count="52" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.rooms">
+      <metrics statements="21" coveredstatements="21" conditionals="22" coveredconditionals="13" methods="8" coveredmethods="8"/>
+      <file name="RoomForm.tsx" path="/Users/fabi/Desktop/Apps/Prueba_Tecnica_ITBF/frontend/src/components/rooms/RoomForm.tsx">
+        <metrics statements="21" coveredstatements="21" conditionals="22" coveredconditionals="13" methods="8" coveredmethods="8"/>
+        <line num="27" count="12" type="cond" truecount="1" falsecount="1"/>
+        <line num="28" count="12" type="cond" truecount="1" falsecount="1"/>
+        <line num="29" count="12" type="cond" truecount="1" falsecount="1"/>
+        <line num="30" count="12" type="stmt"/>
+        <line num="32" count="12" type="stmt"/>
+        <line num="33" count="12" type="stmt"/>
+        <line num="34" count="12" type="stmt"/>
+        <line num="36" count="12" type="stmt"/>
+        <line num="37" count="3" type="stmt"/>
+        <line num="38" count="3" type="stmt"/>
+        <line num="41" count="12" type="stmt"/>
+        <line num="42" count="2" type="stmt"/>
+        <line num="43" count="2" type="stmt"/>
+        <line num="48" count="2" type="stmt"/>
+        <line num="49" count="2" type="stmt"/>
+        <line num="50" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="53" count="12" type="stmt"/>
+        <line num="64" count="36" type="stmt"/>
+        <line num="74" count="2" type="stmt"/>
+        <line num="80" count="18" type="stmt"/>
+        <line num="87" count="2" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.ui">
+      <metrics statements="7" coveredstatements="7" conditionals="2" coveredconditionals="2" methods="1" coveredmethods="1"/>
+      <file name="FormField.tsx" path="/Users/fabi/Desktop/Apps/Prueba_Tecnica_ITBF/frontend/src/components/ui/FormField.tsx">
+        <metrics statements="1" coveredstatements="1" conditionals="2" coveredconditionals="2" methods="1" coveredmethods="1"/>
+        <line num="12" count="296" type="stmt"/>
+      </file>
+      <file name="styles.ts" path="/Users/fabi/Desktop/Apps/Prueba_Tecnica_ITBF/frontend/src/components/ui/styles.ts">
+        <metrics statements="6" coveredstatements="6" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="6" count="2" type="stmt"/>
+        <line num="8" count="2" type="stmt"/>
+        <line num="9" count="2" type="stmt"/>
+        <line num="10" count="2" type="stmt"/>
+        <line num="11" count="2" type="stmt"/>
+      </file>
+    </package>
+    <package name="domain">
+      <metrics statements="27" coveredstatements="25" conditionals="31" coveredconditionals="28" methods="9" coveredmethods="9"/>
+      <file name="hotelRules.ts" path="/Users/fabi/Desktop/Apps/Prueba_Tecnica_ITBF/frontend/src/domain/hotelRules.ts">
+        <metrics statements="9" coveredstatements="9" conditionals="12" coveredconditionals="12" methods="1" coveredmethods="1"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="7" count="4" type="stmt"/>
+        <line num="8" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="9" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="10" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="11" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="12" count="4" type="cond" truecount="4" falsecount="0"/>
+        <line num="13" count="1" type="stmt"/>
+        <line num="15" count="4" type="stmt"/>
+      </file>
+      <file name="roomRules.ts" path="/Users/fabi/Desktop/Apps/Prueba_Tecnica_ITBF/frontend/src/domain/roomRules.ts">
+        <metrics statements="18" coveredstatements="16" conditionals="19" coveredconditionals="16" methods="8" coveredmethods="8"/>
+        <line num="13" count="24" type="cond" truecount="2" falsecount="0"/>
+        <line num="18" count="18" type="stmt"/>
+        <line num="23" count="6" type="stmt"/>
+        <line num="24" count="6" type="stmt"/>
+        <line num="26" count="6" type="cond" truecount="1" falsecount="1"/>
+        <line num="28" count="6" type="cond" truecount="1" falsecount="1"/>
+        <line num="29" count="0" type="stmt"/>
+        <line num="30" count="8" type="cond" truecount="2" falsecount="0"/>
+        <line num="31" count="1" type="stmt"/>
+        <line num="32" count="5" type="cond" truecount="2" falsecount="0"/>
+        <line num="35" count="4" type="cond" truecount="3" falsecount="0"/>
+        <line num="40" count="1" type="stmt"/>
+        <line num="43" count="6" type="stmt"/>
+        <line num="44" count="6" type="cond" truecount="3" falsecount="1"/>
+        <line num="45" count="0" type="stmt"/>
+        <line num="46" count="6" type="cond" truecount="2" falsecount="0"/>
+        <line num="47" count="2" type="stmt"/>
+        <line num="50" count="6" type="stmt"/>
+      </file>
+    </package>
+    <package name="test">
+      <metrics statements="10" coveredstatements="10" conditionals="0" coveredconditionals="0" methods="4" coveredmethods="4"/>
+      <file name="fixtures.ts" path="/Users/fabi/Desktop/Apps/Prueba_Tecnica_ITBF/frontend/src/test/fixtures.ts">
+        <metrics statements="10" coveredstatements="10" conditionals="0" coveredconditionals="0" methods="4" coveredmethods="4"/>
+        <line num="3" count="12" type="stmt"/>
+        <line num="5" count="3" type="stmt"/>
+        <line num="6" count="3" type="stmt"/>
+        <line num="7" count="3" type="stmt"/>
+        <line num="8" count="3" type="stmt"/>
+        <line num="10" count="3" type="stmt"/>
+        <line num="16" count="3" type="stmt"/>
+        <line num="19" count="5" type="stmt"/>
+        <line num="22" count="6" type="stmt"/>
+        <line num="23" count="7" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>

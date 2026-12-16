@@ -10,7 +10,7 @@ El **backend** (API en Laravel) y el **frontend** (SPA en React) están desacopl
 ## Instalación
 
 ```bash
-git clone <URL_DEL_REPOSITORIO> decameron
+git clone https://github.com/fabian-otalora/prueba_tecnica.git decameron
 ```
 
 ```bash
